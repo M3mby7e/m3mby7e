@@ -48,7 +48,7 @@ Network automation — Python, Terraform, Cisco NSO/CDO, REST APIs for secure co
 
 🌱 Currently leveling up
 
-Honest about where I'm growing: building cloud security and DevOps fundamentals (containers, Kubernetes, CI/CD, IaC) on top of my CCSP and OCI/Azure certifications, and deepening advanced offensive security. The goal over the next couple of years is to grow into a Security Architect role — combining the network, offensive, and AI-security foundations I already have with cloud and DevSecOps depth.
+Learning on how to build agents.
 
 (Specific projects and employer details omitted for confidentiality.)
 
